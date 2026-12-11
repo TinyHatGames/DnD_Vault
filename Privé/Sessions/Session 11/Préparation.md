@@ -1,10 +1,10 @@
 ## Précédemment, dans *Cérémonie et Bains de Pluie*
 
-Au cœur du Puits des Songes, nos héros assistèrent à la Veillée du Reflet, un rituel au cours duquel Nyxara plongea dans les eaux du Grand Miroir. Elle y découvrit d'étranges visions mêlant le passé de ses compagnons à un avenir incertain. Bouleversée, elle parvint néanmoins, à son retour, à maîtriser pour la première fois sa transformation lupine. 
+*Au cœur du Puits des Songes, nos héros assistèrent à la Veillée du Reflet, un rituel au cours duquel Nyxara plongea dans les eaux du Grand Miroir. Elle y découvrit d'étranges visions mêlant le passé de ses compagnons à un avenir incertain. Bouleversée, elle parvint néanmoins, à son retour, à maîtriser pour la première fois sa transformation lupine.* 
 
-Pendant ce temps, Maro révéla aux autres le destin tragique de Sirae, son ancienne compagne, une exploratrice génasie assassinée par les Treize. Espérant retrouver la trace de ses recherches, il convainquit le groupe de l'accompagner dans un avant-poste oublié, enfoui sous la cité. 
+*Pendant ce temps, Maro révéla aux autres le destin tragique de Sirae, son ancienne compagne, une exploratrice génasie assassinée par les Treize. Espérant retrouver la trace de ses recherches, il convainquit le groupe de l'accompagner dans un avant-poste oublié, enfoui sous la cité.* 
 
-Après une nuit de repos, les aventuriers traversèrent des galeries submergées, découvrirent un coffre contenant une corde enchantée, puis débouchèrent dans une immense caverne où trois méfites de vapeur avaient détourné l'eau pour alimenter leurs bains. Grâce à une diversion aussi grotesque qu'ingénieuse, ils parvinrent à rétablir le mécanisme d'un ancien pont-levis et à franchir le passage sans combattre. Notre histoire reprend alors que les compagnons viennent de pénétrer dans l'avant-poste abandonné de Sirae, où les secrets de sa disparition attendent peut-être encore d'être découverts.
+*Après une nuit de repos, les aventuriers traversèrent des galeries submergées, découvrirent un coffre contenant une corde enchantée, puis débouchèrent dans une immense caverne où trois méfites de vapeur avaient détourné l'eau pour alimenter leurs bains. Grâce à une diversion aussi grotesque qu'ingénieuse, ils parvinrent à rétablir le mécanisme d'un ancien pont-levis et à franchir le passage sans combattre. Notre histoire reprend alors que les compagnons viennent de pénétrer dans l'avant-poste abandonné de Sirae, où les secrets de sa disparition attendent peut-être encore d'être découverts.*
 
 ## Reprise à table
 

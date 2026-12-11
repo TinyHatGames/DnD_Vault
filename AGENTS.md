@@ -10,3 +10,9 @@
 - Les commentaires de préparation, le suivi de ce qui reste à révéler et les pistes de séances futures vont dans `Privé/`.
 - Respecter les suppressions et corrections faites par l'utilisateur ; ne pas les réintroduire en recopiant une ancienne version.
 - Avant livraison, relire les nouveaux contenus publics et leurs liens pour détecter tout apport de la préparation privée. Ne pas lancer le déploiement sans demande de l'utilisateur.
+
+## Style des illustrations narratives
+
+L’utilisateur a validé les illustrations de la session 11 comme référence pour les prochaines scènes de Naeth. Garder leur fantasy peinte et texturée, leurs matières patinées et leurs ombres froides ponctuées d’éclats chauds. Saisir les personnages en plein geste, avec des poses naturelles, des cadrages obliques ou asymétriques et des éléments du décor qui réagissent à l’action. Privilégier des contours expressifs et éviter les poses figées, les compositions trop symétriques et les finitions trop lisses.
+
+Les trois références visuelles sont les fichiers `Public/Images/S11_01_Cascade_Detournee.png`, `Public/Images/S11_02_Guenaude_Des_Bassins.png` et `Public/Images/S11_03_Salle_Des_Temoignages.png`. Les prompts utilisés sont dans `Privé/Sessions/Session 11/Images/Prompts - Illustrations Session 11.md`.

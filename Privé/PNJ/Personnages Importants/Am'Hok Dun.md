@@ -60,15 +60,15 @@ reactions:
 
 **Am’Hok Dun** est un prêtre-combattant du **[[Culte des Huit]]**, envoyé à **[[Koruha]]** dans un contexte de tension croissante autour de la progression de [[Selve Sélène|la Selve]]. Officiellement, il vient offrir au bourg forestier le soutien moral, rituel et militaire du culte : bénir les morts, rassurer les habitants, rappeler que [[Huit|les Huit]] veillent sur les frontières de [[Naeth]], et aider Koruha à tenir face aux menaces.
 
-En réalité, sa présence répond à des objectifs bien plus froids. Le culte a entendu des **rumeurs préoccupantes** : la Selve progresse, un nom ancien circule à nouveau — **[[Le Viridien|le Viridien]]** —, [[Mira Vanis]] semble prendre de plus en plus d’importance à Koruha, et des prisonniers récemment arrivés paraissent être au centre d’événements anormaux. Am’Hok a donc été envoyé non seulement pour **affermir l’autorité des Huit dans la région**, mais aussi pour **évaluer**, **encadrer** et si nécessaire **rappeler chacun à sa place**.
+En réalité, sa présence répond à des objectifs bien plus froids. Le culte a entendu des **rumeurs préoccupantes** : la Selve progresse, un nom ancien circule à nouveau — **[[Le Viridien|le Viridien]]** —, [[Mira Vanis]] semble prendre de plus en plus d’importance à Koruha, et des prisonniers récemment arrivés paraissent être au centre d’événements anormaux. Am’Hok a donc été envoyé non seulement pour **affermir l’autorité des Huit dans la région**, mais aussi pour **évaluer**, **encadrer** et si nécessaire **rappeler chacun à sa place**. Son objectif est d'ériger un nouveau monolithe à Koruha pour rétablir le pouvoir vacillant des [[Privé/Factions/Huit|Huit]] sur Naeth.
 
-Il n’est pas un fanatique hurlant, ni un bourreau théâtral. C’est pire : c’est un homme **courtois**, **mesuré**, **extrêmement intelligent**, qui parle doucement et regarde les gens comme s’ils étaient déjà en train de révéler ce qu’ils voulaient lui cacher.
+Il n’est pas un fanatique hurlant, ni un bourreau théâtral. C’est pire : c’est un homme **courtois**, **mesuré**, **extrêmement intelligent**, qui parle doucement et regarde les gens comme s’il savait exactement ce qu'ils pensent.
 
 ---
 
 ## Apparence
 
-Am’Hok Dun est un **humain** qui semble avoir entre **quarante et cinquante ans**. Il est **grand**, mais sa silhouette paraît encore plus verticale grâce à des **chaussures réhaussées en bois**, presque rituelles, qui lui donnent une stature légèrement irréelle. Rien chez lui n’évoque la lourdeur ou la masse ; il est **très sec**, sans jamais paraître osseux. Son corps a quelque chose d’ascétique : des **muscles longs, nets, bien développés**, façonnés par une discipline rigoureuse plutôt que par la force brute.
+Am’Hok Dun est un **humain** qui semble avoir entre **quarante et cinquante ans**. Il est **grand**, mais sa silhouette paraît encore plus verticale grâce à des **chaussures rehaussées en bois**, presque rituelles, qui lui donnent une stature légèrement irréelle. Rien chez lui n’évoque la lourdeur ou la masse ; il est **très sec**, sans jamais paraître osseux. Son corps a quelque chose d’ascétique : des **muscles longs, nets, bien développés**, façonnés par une discipline rigoureuse plutôt que par la force brute.
 
 Il est **entièrement chauve**, **parfaitement imberbe**, et cette absence totale de pilosité renforce l’impression qu’il s’est dépouillé de tout ce qui n’était pas essentiel. Son visage est sobre, dur sans être cruel, marqué par des **yeux cernés**, soulignés d’un **noir profond** qui leur donne quelque chose de rituel, presque funéraire. Ce regard est l’un de ses traits les plus troublants : il semble calme, attentif, presque bienveillant, mais il donne aussi l’impression qu’il ne dort jamais vraiment, qu’il observe tout, qu’il n’oublie rien.
 
@@ -183,6 +183,10 @@ Les personnages pourraient être :
 - ou des éléments perturbateurs qu’il faudra surveiller étroitement.
     
 
+### 6. Construire un nouveau monolithe
+
+Am'Hok a pour mission de construire un nouveau monolithe pour rétablir le contrôle des Huit sur l'île de Naeth, qui s'est déstabilisé suite à l'avancée inexorable de la selve et à la destruction du précédent édifice. C'est une mission secrête, et même Am'Hok n'en connait pas les tenants et aboutissants. Il sait que les monolithes font partie du secret derrière les pouvoir des Huit, mais il ne sait pas exactement comment cela fonctionne.
+
 ---
 
 ## Personnalité
@@ -199,7 +203,7 @@ Il est :
     
 - **courtois** ;
     
-- **volontairement lisible en surface, opaques en profondeur**.
+- **volontairement lisible en surface, opaque en profondeur**.
     
 
 Il sait se montrer chaleureux quand il le faut. Il peut parler doucement à un blessé, se montrer digne avec les endeuillés, complimenter un garde pour sa ténacité, ou remercier sincèrement quelqu’un pour son service. Mais cette chaleur n’efface jamais la sensation qu’il pèse les âmes derrière les mots.
