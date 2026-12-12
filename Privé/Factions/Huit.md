@@ -4,4 +4,8 @@ La hiérarchie est redéfinie tous les dix ans par une série d’épreuves. Cha
 
 Le chef de la maison dominante porte le titre de [[Prima]]. La maison actuelle est celle des [[Lo-Kag]]. Leur autorité politique et religieuse s’exerce par le [[Culte des Huit]] et les [[Monolithes des Huit]].
 
-[[Le Viridien]] les accuse d’avoir détourné ou corrompu les [[Larmes de Lune]]. Les fresques des [[Cavernes de la Pluie Liée]] confirment qu’un ancien réseau d’ancrages lié à l’[[Aiguille]] a effectivement forcé la pluie à travers un rituel qui altéra la [[Selve Sélène]]. Le but initial du procédé et l’usage exact de la puissance captée restent inconnus.
+[[Le Viridien]] les accuse d’avoir détourné ou corrompu les [[Larmes de Lune]]. Les fresques des [[Cavernes de la Pluie Liée]] confirment qu’un ancien réseau d’ancrages lié à l’[[Aiguille]] a effectivement forcé la pluie à travers un rituel qui altéra la [[Selve Sélène]].
+
+## Secret MJ
+
+Les [[Privé/Concepts/Monolithes des Huit|monolithes]] alimentent les pouvoirs régionaux des chefs de maison et forment aussi une défense contre le continent. La [[Privé/Factions/Lo'Zath|maison Lo’Zath]], au dernier rang de la hiérarchie, est représentée par [[Privé/PNJ/Personnages Importants/Til'Worek|Til’Worek]]. La restauration du monolithe de Koruha lui a rendu ses pouvoirs.

@@ -13,5 +13,11 @@ La salle principale fonctionne déjà autour d’un grand brasero où les fidèl
 
 Le chantier doit être terminé pour la prochaine pleine lune. Am’Hok veut y appeler la protection des [[Huit]] et a annoncé que Koruha ne serait plus déplacée, malgré la stratégie historique de survie de la ville.
 
-Une fois le chantier terminé, le monolithe sera consacré par la pluie sélène et se transformera en une entité d'un seul bloc de pierre. 7ème monolithe en plus des 6 toujours debout et de l'[[Privé/Lieux/Aiguille|Aiguille]], il permettra au pouvoir des Huit de retrouver sa stabilité.
+## État à la session 12
+
+La consécration a changé les troncs en un seul bloc de pierre qui conserve les reliefs du bois et de l’écorce. Les habitants, éprouvés par les attaques répétées des gnolls, se pressent au brasero pour y brûler leurs possessions. Leur espoir renforce l’emprise d’Am’Hok sur la ville.
+
+## Secret MJ
+
+L’ouvrage remplace l’ancrage perdu et complète les six autres monolithes et l’[[Privé/Lieux/Aiguille|Aiguille]]. La défense de Naeth est réactivée et [[Privé/PNJ/Personnages Importants/Til'Worek|Til’Worek]], chef de la [[Privé/Factions/Lo'Zath|maison Lo’Zath]], retrouve ses pouvoirs. Voir [[Privé/Concepts/Monolithes des Huit|le fonctionnement du réseau]].
 

@@ -9,3 +9,7 @@ Elle porte l’une des dagues transmutées par [[Rillifane Rallathil]] et un [[C
 ## Lycanthropie séléenne
 
 Une exposition aux [[Larmes de Lune]] déclenche sa [[Vision de Nyxara|vision]] puis sa transformation. Voir [[Nyxara - Forme lupine séléenne]] et [[Séléens]].
+
+## Vision de la Veillée — repères MJ
+
+[[Privé/Sessions/Session 10/Vision de Nyxara - Session 10|Texte de la vision]] · [[Privé/Concepts/Veillée du Reflet#Interprétation de la vision de Nyxara — secret MJ|Interprétation pour le MJ]].

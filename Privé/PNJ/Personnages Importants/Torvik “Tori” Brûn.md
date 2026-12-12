@@ -40,3 +40,7 @@ Tori ne sait pas nager. Lors de l'exploration des profondeurs du Puits à la ses
 Bras droit de [[Mira Vanis]] et figure importante des [[Sentinelles]]. Tori l’a représentée au dîner d’[[Am'Hok Dun|Am’Hok Dun]], où il a couvert les héros en détournant une interrogation trop insistante.
 
 Il accompagne l’expédition vers [[Sève-loin]] afin de défendre les intérêts de la [[Garde Sylvestre de Koruha]] et de transmettre des informations par colibris messagers. Il a survécu à la [[Fleur carnivore colossale]], dont il fut l’un des premiers prisonniers.
+
+## Camp des blessés
+
+À la session 12, Tori a repris contact par colibri avec les survivants. Ils se soignent et tiennent un camp de fortune dans une petite clairière de la Selve. Tori a déjà envoyé un message à [[Privé/PNJ/Personnages Importants/Mira Vanis|Mira]]. Il quitte le Puits **à l’aurore** pour rejoindre les blessés, puis compte faire son rapport à Mira en personne.

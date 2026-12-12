@@ -16,3 +16,7 @@ Siraë fut tuée par [[Les Treize]]. Buffo disparut après sa mort et Maro consa
 Ses notes conservées au Puits comparent les glyphes aux [[Monolithes des Huit]] et portent, sur leur dernière page, le symbole des [[Les Treize|Treize]]. Elles peuvent permettre aux héros de retrouver les cavernes et de poursuivre son enquête.
 
 Voir [[Maro et Buffo - Les jours perdus]].
+
+## Les documents retrouvés
+
+Les héros et Maro ont retrouvé ses feuillets dans la salle des témoignages. Ils éclairent les six tapisseries, de l’arrivée des Goliaths à l’exode du peuple aquatique. Maro compte en faire rapport au Conseil des Reflets. Le lien entre cette découverte et sa mort reste à établir en jeu.

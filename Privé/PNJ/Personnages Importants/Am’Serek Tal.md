@@ -22,3 +22,6 @@ Son commandement s’est montré hésitant dans la [[Fleur carnivore colossale]]
 
 La rencontre préparée avec [[Le Viridien]] commence par une attaque immédiate d’Am’Serek, rapidement immobilisé par les racines. Sa loyauté va au culte et à la mission avant tout.
 
+## Sort après la clairière — secret MJ
+
+[[Privé/PNJ/Personnages Importants/Le Viridien|Le Viridien]] a fait interroger puis tuer Am’Serek et les autres prêtres retenus à la pleine lune. Les héros ont quitté la clairière avant leur mort.

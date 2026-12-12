@@ -12,3 +12,6 @@ Chanson relatant l’incendie d’un village du nord et la traque d’un enfant 
 
 Le texte complet est conservé dans la page de [[Zooki]].
 
+## Origine — secret MJ
+
+[[Privé/PNJ/Personnages Secondaires/Divo|Divo]] a écrit la chanson dans sa jeunesse à partir d’une vision suscitée par une transe envoyée par [[Privé/PNJ/Personnages Importants/Titania|Titania]]. Il se trouve à [[Privé/Lieux/Villes/Dratholm|Dratholm]].

@@ -4,6 +4,12 @@ Ils ont incendié le village de [[Zooki]] afin de tuer l’enfant roux qui jouai
 
 [[Le Viridien]] est un ancien membre. Lors de la séparation du groupe, il a conservé le symbole lunaire en retirant les trois traits.
 
-[[L’Écorcheur]], l’un des Treize, a retrouvé Zooki grâce à la [[Complainte du Goupil]]. Il a été tué par [[Lola]] après avoir assassiné [[Rob]] et [[Bjorg]]. Les Treize ne sont désormais plus que douze.
+[[L’Écorcheur]], l’un des Treize, a retrouvé Zooki grâce à la [[Complainte du Goupil]]. Il a été tué par [[Lola]] après avoir assassiné [[Rob]] et [[Bjorg]]. Sa mort a laissé une place vacante.
+
+## Secret MJ
+
+Le [[Privé/PNJ/Personnages Importants/Fils d’Orla|fils d’Orla]], une liche, a pris cette place. C’est le jeune homme roux dont Nyxara a vu le tatouage durant la Veillée.
+
+À [[Privé/Lieux/Villes/Dratholm|Dratholm]], [[Privé/PNJ/Personnages Secondaires/Divo|Divo]] peut orienter le groupe vers un combattant de la fosse qui porte une lune barrée. Son rôle exact reste à établir.
 
 ![[13.png]]

@@ -54,3 +54,7 @@ Dors, goupil, dors sous la lune,
 Sors ta flûte et ton destin.  
 Joue la mélodie des rancunes,  
 Et fais payer les assassins.
+
+## Titania — secret MJ
+
+[[Privé/PNJ/Personnages Importants/Titania|Titania]] a choisi Zooki dans son enfance et l’a doué d’un charme irrésistible. [[Privé/PNJ/Personnages Secondaires/Divo|Divo]], le maître de Lola, est une piste pour découvrir ce lien.

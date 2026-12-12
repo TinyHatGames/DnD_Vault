@@ -18,7 +18,7 @@ Les grands préceptes de la religion sont un respect profond pour les Huit et le
 
 Les lieux de culte sont d’immenses [[Monolithes des Huit|monolithes]] de pierre en forme d’obélisque. Le [[Monolithe de Koruha]], exceptionnellement construit en bois, doit ancrer le culte dans une cité historiquement mobile.
 
-Le clergé a envoyé [[Am'Hok Dun|Am’Hok Dun]] à [[Koruha]] avec une délégation de prêtres. Sous couvert de soins, de reconstruction et de protection, il cherche à réaffirmer l’autorité des Huit, enquêter sur [[Le Viridien]] et obtenir une voie d’accès au [[Khar]] indépendante de l’[[Ordre de Tsaln]].
+Le clergé a envoyé [[Am'Hok Dun|Am’Hok Dun]] à [[Koruha]] avec une délégation de prêtres. Sous couvert de soins, de reconstruction et de protection, il cherche à réaffirmer l’autorité des Huit, enquêter sur [[Le Viridien]] et obtenir une voie d’accès au [[Khar]] indépendante de l’[[Ordre de Tsaln]]. À la session 12, la consécration du [[Privé/Lieux/Monolithe de Koruha|monolithe]] est achevée et les attaques des gnolls renforcent l’adhésion des habitants au culte.
 
 Expressions courantes de fidèles et membres du clergé :
 

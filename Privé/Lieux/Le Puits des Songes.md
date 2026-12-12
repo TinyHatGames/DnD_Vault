@@ -32,3 +32,11 @@ Un pacte très ancien lie cependant le Puits à Tsaln : du Khar contre les biens
 La transformation de [[Nyxara]] lui vaut le titre respectueux de **[[Porte-Songe]]**. Si elle accepte d’accomplir la [[Veillée du Reflet]], ses compagnons peuvent descendre comme témoins. Le retour de [[Buffo]], ancien animal lié de [[Siraë]], et les recherches de [[Maro]] sur [[Les Treize]] justifient également la convocation d’une audience. Les affaires de Siraë peuvent ensuite conduire le groupe aux [[Cavernes de la Pluie Liée]].
 
 Voir [[Conception du village]].
+
+## Conseil des Reflets et échanges — session 12
+
+Le lendemain du retour de l’avant-poste, [[Privé/PNJ/Personnages Importants/Maro|Maro]] fait le compte rendu au Conseil des Reflets, sauf si les héros souhaitent lui parler eux-mêmes. Si les héros lui présentent leurs découvertes, les anciens s’intéressent vivement au passé de leur peuple et déplorent que ces connaissances se soient perdues. Ils enverront des explorateurs à l’avant-poste pour recueillir toutes les informations disponibles.
+
+Le Conseil peut aussi recevoir les feuillets de [[Privé/PNJ/Personnages Importants/Siraë|Siraë]] et la [[Privé/Objets/Boîte de Colin Bastide|boîte de Colin Bastide]].
+
+[[Privé/PNJ/Personnages Importants/Olo|Olo]] gère les échanges au seuil. Les négociants de Tsaln ne descendent pas. Le Conseil pourrait envisager d’arrêter le commerce du [[Privé/Concepts/Khar|Khar]] si les héros trouvent une autre source pour les matériaux et biens essentiels.

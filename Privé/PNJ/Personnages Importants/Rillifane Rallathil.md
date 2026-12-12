@@ -19,5 +19,5 @@ Il leur a révélé qu’un elfe ancien, [[Le Viridien]], guidait désormais la 
 
 ## Secret MJ
 
-Le Viridien le qualifie d’« imposteur ». La nature exacte de ce conflit religieux et de la légitimité de Rillifane reste à déterminer.
+Le Viridien le qualifie d’« imposteur » parce qu’il attendait de lui qu’il prenne le parti des elfes pendant la guerre contre les Goliaths. Rillifane est le dieu de la nature. Il a cherché à préserver la Selve, sa faune et sa flore pendant le conflit.
 

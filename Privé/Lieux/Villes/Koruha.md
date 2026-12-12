@@ -61,3 +61,7 @@ peu importe ce que la Selve reprend, la ville **refleurit chaque matin**.
 Les attaques de [[Gnolls]] sont devenues plus coordonnées sous l’influence du [[Le Viridien|Viridien]]. Après une incursion nocturne, [[Am'Hok Dun|Am’Hok Dun]] et une délégation des [[Huit]] sont venus porter secours à la population tout en renforçant l’autorité du culte.
 
 Le projet de monolithe remet en cause la stratégie fondamentale de la ville : Am’Hok a annoncé que Koruha ne serait plus déplacée, alors que la cité survit depuis des générations en reculant devant la Selve.
+
+## État à la session 12 — MJ
+
+Les attaques répétées des gnolls nourrissent l’inquiétude des habitants et renforcent la popularité d’Am’Hok. Le [[Privé/Lieux/Monolithe de Koruha|monolithe est achevé et pétrifié]]. Les fidèles se pressent au brasero pour y brûler leurs possessions.

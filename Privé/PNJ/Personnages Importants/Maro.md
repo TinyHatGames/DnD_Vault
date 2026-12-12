@@ -72,3 +72,9 @@ reactions:
   - name: "Déflexion des projectiles"
     desc: "Quand Maro est touché par une attaque à distance, il peut réduire les dégâts de 1d10 + 3. S’il réduit les dégâts à 0, il peut rattraper ou renvoyer le projectile."
 ```
+
+## Après l’avant-poste
+
+À la session 12, Maro veut rapporter les feuillets de [[Privé/PNJ/Personnages Importants/Siraë|Siraë]] au Conseil des Reflets. Le lendemain, il fait lui-même le compte rendu, sauf si les héros souhaitent s’adresser au Conseil. Après avoir parlé à Buffo et au Conseil, il prévoit de remercier les héros et de poursuivre sa route de son côté.
+
+Il leur révèle comment le contacter : trouver un crapaud et lui faire avaler une pilule spéciale. Il garde pour lui ce qui se produit ensuite.

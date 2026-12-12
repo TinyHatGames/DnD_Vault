@@ -8,4 +8,6 @@ Au [[Temple de Rillifane]], son offrande est devenue le [[Javelot du Saule]]. Il
 
 Il se méfie du [[Culte des Huit]], même si la discipline martiale de ses prêtres lui a valu le respect de [[Kot]].
 
+## Le choix annoncé par la Veillée — secret MJ
 
+La vision de Nyxara annonce un choix entre aider Nyxara dans sa vengeance contre les Duergars et prêter allégeance à la [[Privé/Concepts/Reines Mères|reine noire]]. La décision appartient à Josué quand le dilemme se présente en jeu.

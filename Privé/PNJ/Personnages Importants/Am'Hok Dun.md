@@ -339,3 +339,7 @@ C’est un homme qui peut bénir une foule au coucher du soleil, parler avec dou
 - Il a organisé le dîner politique qui devait jauger les héros et préparer une expédition secrète vers [[Sève-loin]].
 - Il a accepté quatre contreparties : une recommandation d’[[Orla]] à la [[Confrérie des Cîmes]], l’accès de [[Josué]] aux cavernes du [[Mont Urzal]], une aide à [[Nyxara]] pour approcher un groupe d’[[Hyptis]], et une faveur future pour [[Zooki]].
 - Il a placé [[Am’Serek Tal]] à la tête du convoi et reconnu [[Ox]] comme guide, sans savoir qu’il s’agissait de [[Maro]].
+
+## Koruha après la pleine lune
+
+À la session 12, le [[Privé/Lieux/Monolithe de Koruha|monolithe est achevé]] et Am’Hok a renforcé son emprise sur la ville en quelques jours. Les attaques répétées des gnolls poussent les habitants à chercher protection auprès du culte et à brûler leurs possessions au brasero.

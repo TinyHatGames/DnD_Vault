@@ -39,3 +39,7 @@ Ce pacte est avantageux pour les deux parties et assure un réel confort aux hab
 | 2   | **Croissance parasite** — Veines vertes / racines sous peau, désavantage CHARISME temporaire. |
 | 3   | **Écho émotionnel** — Impossible de cacher une émotion forte pendant quelques heures.         |
 | 4   | **Verdissement** — Sensibilité accrue à [[Selve Sélène|la Selve]], rêves étranges, fatigue au réveil.          |
+
+## Autres usages du Khar — secret MJ
+
+Lors de certains rites noirs, l’Ordre brûle des victimes vivantes avec du [[Privé/Concepts/Khar|Khar]]. Ces rites confèrent l’immortalité et une force surhumaine. Les échanges ordinaires se font au seuil par l’intermédiaire d’[[Privé/PNJ/Personnages Importants/Olo|Olo]], sans descente des négociants dans le Puits.

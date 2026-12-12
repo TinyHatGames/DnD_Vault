@@ -33,3 +33,11 @@ Il apparaît comme un elfe sans âge, pieds nus, portant un immense bâton et un
 ## Secret MJ — rencontre préparée
 
 À la pleine lune, il doit arrêter l’expédition à la frontière du village, proposer aux héros de repartir avec les blessés et retenir les prêtres. Les [[Gnolls]] surgissent avec les premières Larmes de Lune. Il peut laisser passer les héros si la présence de Thaelor prouve qu’ils ne sont pas ses véritables ennemis.
+
+## Origines et objectifs — secret MJ
+
+Le Viridien a 511 ans et vient d’une famille noble de l’ancien [[Privé/Factions/Royaume Sylvestre Occidental|Royaume Sylvestre Occidental]]. Il a vu les elfes, inféodés aux Goliaths, se soulever contre la captation de la pluie de lune. Le grand roi elfe a détruit le monolithe et déclenché une guerre qui a dévasté le royaume.
+
+Il reproche à Rillifane de ne pas avoir sauvé les elfes. Rillifane a cherché à préserver la Selve, sa faune et sa flore. Le Viridien veut étendre la forêt jusqu’au sommet du mont Urzal et restaurer le royaume sylvestre en chassant les Goliaths et leur influence.
+
+Il s’est attaché aux gnolls et a passé du temps à leur apprendre notamment à parler et à lire. Il a fait interroger et torturer les prêtres retenus dans la clairière, puis les a tués et livrés aux gnolls. Les héros ont vu les prêtres être retenus et trouvé des traces après l’averse. Leur mort reste inconnue du groupe.
